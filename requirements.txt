@@ -1,0 +1,9 @@
+# Flask Web Application Requirements
+# Install with: pip install -r requirements_flask.txt
+
+Flask==3.0.0
+Werkzeug==3.0.1
+opencv-python==4.13.0.92
+numpy==2.2.6
+torch==2.5.1+cu121
+Pillow==11.0.0
